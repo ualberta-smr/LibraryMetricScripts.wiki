@@ -1,5 +1,5 @@
 ```
-mysqldump -u libcomp --no-create-info --skip-triggers libcomp_staging Chart Domain Issue Library LibraryRelease Metric MetricsEntry -p > metricsdump_June15.sql 
+mysqldump -u libcomp --no-create-info --skip-triggers libcomp_staging  Domain Library Issue Metric LibraryRelease MetricsEntry -p > metricsdump_June15.sql 
 ```
 
 Couple of problems:
