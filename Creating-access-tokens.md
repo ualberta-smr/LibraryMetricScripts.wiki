@@ -12,7 +12,10 @@ The project requires adding your GitHub and StackExchange access tokens.
 
 # StackOverflow Token
 
+Visuals to help follow the official guide: https://api.stackexchange.com/docs/authentication
+
 1. Go here https://stackapps.com/apps/oauth/register and register an app (doesn't have to be real)
+
     Make sure Enable Client Side OAuth Flow is checked
 
 ![](https://github.com/ualberta-smr/LibraryMetricScripts/blob/master/documentation/RegisterToStackApps.png)
