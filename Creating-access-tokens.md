@@ -18,28 +18,18 @@ Visuals to help follow the official guide: https://api.stackexchange.com/docs/au
 
     Make sure Enable Client Side OAuth Flow is checked
 
-![](https://github.com/ualberta-smr/LibraryMetricScripts/blob/master/documentation/RegisterToStackApps.png)
+![](https://github.com/ualberta-smr/LibraryMetricScripts/blob/master/documentation/SARegister.png)
 
 ### You will get 
 
-![](https://github.com/ualberta-smr/LibraryMetricScripts/blob/master/documentation/AppDetails.png)
+**\*The "Key" is the token you need to put in the Config.json\***
+
+![](https://github.com/ualberta-smr/LibraryMetricScripts/blob/master/documentation/LibCompDetails.png)
 
 ### The redirect uri is default if you have client side oauth flow enabled
 
 ![](https://github.com/ualberta-smr/LibraryMetricScripts/blob/master/documentation/ClientSideFlow.png)
 
-2. Go to this url: https://stackoverflow.com/oauth?client_id="insert client id"&scope=no_expiry&redirect_uri=https://stackexchange.com/oauth/login_success and approve
+2. Go to this url: https://stackoverflow.com/oauth/dialog?client_id="insert client id"&scope=no_expiry&redirect_uri=https://stackexchange.com/oauth/login_success and approve
 
 ![](https://github.com/ualberta-smr/LibraryMetricScripts/blob/master/documentation/ApproveApp.png)
-
-**The url will change to: https://stackexchange.com/oauth/login_success?code="some code given to you"**
-
-You need the code given.
-
-3. Send a POST request to https://stackoverflow.com/oauth/access_token with parameters client_id, client_secret, code, redirect_uri:
- 
-curl example:
-
-`curl -d "client_id="client id"&client_secret=<"client secret"&code="code from previous step"&redirect_uri=https://stackexchange.com/oauth/login_success" -X POST https://stackoverflow.com/oauth/access_token`
-
-The response will be your access token
